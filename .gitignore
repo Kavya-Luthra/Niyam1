@@ -1,0 +1,9 @@
+package/
+npm.tgz
+node_modules/
+*.db*
+.env
+public/app*
+public/*.woff2
+public/uploads/
+check.png
